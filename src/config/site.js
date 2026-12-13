@@ -69,54 +69,95 @@ export const TESTIMONIALS = [
   },
 ]
 
-export function buildJsonLd() {
-  return {
-    '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'LocalBusiness',
-        '@id': `${SITE.url}/#business`,
-        name: SITE.brand,
-        url: SITE.url,
-        description: SITE.description,
-        telephone: `+${SITE.whatsapp}`,
-        priceRange: SITE.priceRange,
-        image: `${SITE.url}/og-image.svg`,
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: SITE.address.streetAddress,
-          addressLocality: SITE.address.addressLocality,
-          addressCountry: SITE.address.addressCountry,
-        },
-        areaServed: SITE.areaServed,
-        openingHours: SITE.openingHoursSpec,
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: SOCIAL_PROOF.avgRating,
-          reviewCount: '120',
-        },
-        sameAs: SITE.sameAs,
+/**
+ * @param {{ areaName?: string, pageUrl?: string, pageTitle?: string, pageDescription?: string, breadcrumbs?: {name:string, path:string}[] }} [ctx]
+ */
+export function buildJsonLd(ctx = {}) {
+  const areaServed = ctx.areaName ?? SITE.areaServed
+  const pageUrl = ctx.pageUrl ?? SITE.url
+  const pageTitle = ctx.pageTitle ?? SITE.title
+  const pageDescription = ctx.pageDescription ?? SITE.description
+
+  const graph = [
+    {
+      '@type': 'LocalBusiness',
+      '@id': `${SITE.url}/#business`,
+      name: SITE.brand,
+      url: SITE.url,
+      description: SITE.description,
+      telephone: `+${SITE.whatsapp}`,
+      priceRange: SITE.priceRange,
+      image: `${SITE.url}/og-image.svg`,
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: SITE.address.streetAddress,
+        addressLocality: SITE.address.addressLocality,
+        addressCountry: SITE.address.addressCountry,
       },
-      {
-        '@type': 'Service',
-        name: 'Doorstep scrap pickup & recycling',
-        provider: { '@id': `${SITE.url}/#business` },
-        areaServed: SITE.areaServed,
-        offers: {
-          '@type': 'Offer',
-          price: '0',
-          priceCurrency: 'PKR',
-          description: 'Free pickup — you receive payment for scrap',
-        },
+      areaServed: { '@type': 'City', name: 'Islamabad' },
+      openingHours: SITE.openingHoursSpec,
+      aggregateRating: {
+        '@type': 'AggregateRating',
+        ratingValue: SOCIAL_PROOF.avgRating,
+        reviewCount: '120',
       },
-      {
-        '@type': 'FAQPage',
-        mainEntity: FAQ_ITEMS.map((f) => ({
-          '@type': 'Question',
-          name: f.q,
-          acceptedAnswer: { '@type': 'Answer', text: f.a },
-        })),
+      sameAs: SITE.sameAs,
+    },
+    {
+      '@type': 'Service',
+      name: 'Doorstep scrap pickup & recycling',
+      provider: { '@id': `${SITE.url}/#business` },
+      areaServed: { '@type': 'Place', name: areaServed },
+      offers: {
+        '@type': 'Offer',
+        price: '0',
+        priceCurrency: 'PKR',
+        description: 'Free pickup — you receive payment for scrap',
       },
-    ],
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${SITE.url}/#website`,
+      url: SITE.url,
+      name: SITE.name,
+      publisher: { '@id': `${SITE.url}/#business` },
+      potentialAction: {
+        '@type': 'SearchAction',
+        target: `${SITE.url}/areas?q={search_term_string}`,
+        'query-input': 'required name=search_term_string',
+      },
+    },
+    {
+      '@type': 'WebPage',
+      '@id': `${pageUrl}#webpage`,
+      url: pageUrl,
+      name: pageTitle,
+      description: pageDescription,
+      isPartOf: { '@id': `${SITE.url}/#website` },
+      about: { '@type': 'Place', name: areaServed },
+    },
+  ]
+
+  if (ctx.breadcrumbs?.length) {
+    graph.push({
+      '@type': 'BreadcrumbList',
+      itemListElement: ctx.breadcrumbs.map((b, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: b.name,
+        item: `${SITE.url.replace(/\/$/, '')}${b.path}`,
+      })),
+    })
+  } else {
+    graph.push({
+      '@type': 'FAQPage',
+      mainEntity: FAQ_ITEMS.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      })),
+    })
   }
+
+  return { '@context': 'https://schema.org', '@graph': graph }
 }

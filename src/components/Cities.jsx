@@ -1,6 +1,22 @@
 import { motion } from 'framer-motion'
 import { MapPin } from 'lucide-react'
+import { Link } from 'react-router-dom'
+import { sectorPath } from '../data/sector-utils'
 import { AnimatedSection, Stagger, StaggerItem } from './AnimatedSection'
+
+const popularAreas = [
+  { slug: 'd-12-markaz-islamabad', label: 'D-12 Markaz, Islamabad' },
+  { slug: 'd-12-1-islamabad', label: 'D-12/1, Islamabad' },
+  { slug: 'f-10-markaz-islamabad', label: 'F-10 Markaz, Islamabad' },
+  { slug: 'f-10-1-islamabad', label: 'F-10/1, Islamabad' },
+  { slug: 'f-11-markaz-islamabad', label: 'F-11 Markaz, Islamabad' },
+  { slug: 'g-11-markaz-islamabad', label: 'G-11 Markaz, Islamabad' },
+  { slug: 'g-12-markaz-islamabad', label: 'G-12 Markaz, Islamabad' },
+  { slug: 'g-13-markaz-islamabad', label: 'G-13 Markaz, Islamabad' },
+  { slug: 'e-11-markaz-islamabad', label: 'E-11 Markaz, Islamabad' },
+  { slug: 'h-11-markaz-islamabad', label: 'H-11 Markaz, Islamabad' },
+  { slug: 'blue-area-islamabad', label: 'Blue Area, Islamabad' },
+]
 
 const cities = [{ name: 'Islamabad', status: 'Live', live: true }]
 
@@ -13,7 +29,10 @@ export default function Cities() {
           Doorstep pickup across Islamabad
         </h2>
         <p className="mx-auto mt-4 max-w-xl text-kabaar-800/70">
-          Book a free slot and we come to your home, shop or office.
+          Book a free slot and we come to your home, shop or office.{' '}
+          <Link to="/areas" className="text-kabaar-700 font-semibold underline-offset-2 hover:underline">
+            Browse all sectors →
+          </Link>
         </p>
 
         <Stagger className="mt-12 flex flex-wrap justify-center gap-3">
@@ -36,6 +55,23 @@ export default function Cities() {
             </StaggerItem>
           ))}
         </Stagger>
+
+        <div className="mt-14 text-left">
+          <h3 className="font-display text-center text-lg font-bold text-kabaar-900">Popular sectors</h3>
+          <ul className="mt-6 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+            {popularAreas.map((s) => (
+              <li key={s.slug}>
+                <Link
+                  to={sectorPath(s.slug)}
+                  className="border-kabaar-200 hover:border-kabaar-500 flex items-center gap-2 rounded-xl border bg-white px-4 py-3 text-sm font-medium text-kabaar-900 shadow-sm transition hover:shadow-md"
+                >
+                  <MapPin size={16} className="text-kabaar-500 shrink-0" />
+                  Scrap pickup {s.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </AnimatedSection>
   )

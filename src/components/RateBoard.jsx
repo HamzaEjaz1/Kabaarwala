@@ -26,7 +26,8 @@ const todayLabel = new Date().toLocaleDateString('en-PK', {
   day: 'numeric',
 })
 
-export default function RateBoard() {
+/** @param {{ embedded?: boolean }} props */
+export default function RateBoard({ embedded = false }) {
   const [filter, setFilter] = useState('all')
   const [kg, setKg] = useState(DEFAULT_KG)
   const { addItem } = useBag()
@@ -61,18 +62,22 @@ export default function RateBoard() {
     setKg({})
   }
 
-  return (
-    <AnimatedSection className="py-20 sm:py-28" id="rates">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <p className="text-kabaar-600 text-sm font-semibold uppercase tracking-wider">Today&apos;s rates</p>
-        <h2 className="font-display mt-3 text-3xl font-bold text-kabaar-950 sm:text-4xl">
-          Fixed, published rates per kg
-        </h2>
-        <p className="mt-2 text-kabaar-800/70">
-          Type how much you have to see what you&apos;ll get. <time dateTime={new Date().toISOString().slice(0, 10)}>Updated {todayLabel}</time>.
-        </p>
+  const inner = (
+      <div className={embedded ? '' : 'mx-auto max-w-6xl px-4 sm:px-6'}>
+        {!embedded ? (
+          <>
+            <p className="text-kabaar-600 text-sm font-semibold uppercase tracking-wider">Today&apos;s rates</p>
+            <h2 className="font-display mt-3 text-3xl font-bold text-kabaar-950 sm:text-4xl">
+              Fixed, published rates per kg
+            </h2>
+            <p className="mt-2 text-kabaar-800/70">
+              Type how much you have to see what you&apos;ll get.{' '}
+              <time dateTime={new Date().toISOString().slice(0, 10)}>Updated {todayLabel}</time>.
+            </p>
+          </>
+        ) : null}
 
-        <div className="mt-8 flex flex-wrap items-center gap-3">
+        <div className={`flex flex-wrap items-center gap-3 ${embedded ? 'mt-2' : 'mt-8'}`}>
           <div className="flex flex-wrap gap-2 rounded-2xl border border-kabaar-200 bg-white p-1.5 shadow-sm">
             {FILTERS.map((f) => (
               <button
@@ -212,7 +217,7 @@ export default function RateBoard() {
           </div>
           <div className="flex flex-col justify-center">
             <a
-              href="#book"
+              href="/#book"
               className="inline-flex items-center justify-center rounded-full bg-white px-8 py-4 text-center font-bold text-kabaar-800 shadow-lg transition hover:bg-kabaar-50"
             >
               Book this pickup
@@ -220,6 +225,13 @@ export default function RateBoard() {
           </div>
         </motion.div>
       </div>
+  )
+
+  if (embedded) return inner
+
+  return (
+    <AnimatedSection className="py-20 sm:py-28" id="rates">
+      {inner}
     </AnimatedSection>
   )
 }

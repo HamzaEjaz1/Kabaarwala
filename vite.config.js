@@ -14,6 +14,9 @@ export default defineConfig({
           if (id.includes('node_modules/framer-motion')) {
             return 'motion'
           }
+          if (id.includes('node_modules/react-router')) {
+            return 'router'
+          }
           if (id.includes('node_modules')) {
             return 'vendor'
           }
@@ -22,5 +25,7 @@ export default defineConfig({
     },
     target: 'es2020',
     cssMinify: true,
+    modulePreload: { polyfill: false },
+    chunkSizeWarningLimit: 1200,
   },
 })

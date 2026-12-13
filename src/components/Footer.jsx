@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { MOTTO } from '../config/site'
 import { WHATSAPP_DISPLAY } from '../data/rates'
 import { whatsappUrl } from '../utils/whatsapp'
@@ -5,17 +6,18 @@ import { AppStoreBadgeRow } from './AppStoreBadges'
 import { SOCIAL_ICON_LINKS } from './SocialIcons'
 
 const company = [
-  { href: '#how', label: 'How it works' },
-  { href: '#rates', label: 'Rates' },
-  { href: '#business', label: 'For businesses' },
-  { href: '#faq', label: 'FAQ' },
+  { href: '/#how', label: 'How it works' },
+  { href: '/#rates', label: 'Rates' },
+  { href: '/areas', label: 'Islamabad areas', route: true },
+  { href: '/#business', label: 'For businesses' },
+  { href: '/#faq', label: 'FAQ' },
 ]
 
 const buy = [
-  { href: '#buy', label: 'Raddi and cardboard' },
-  { href: '#buy', label: 'Metals' },
-  { href: '#buy', label: 'Plastic' },
-  { href: '#buy', label: 'E-waste and appliances' },
+  { href: '/#buy', label: 'Raddi and cardboard' },
+  { href: '/#buy', label: 'Metals' },
+  { href: '/#buy', label: 'Plastic' },
+  { href: '/#buy', label: 'E-waste and appliances' },
 ]
 
 export default function Footer() {
@@ -51,9 +53,15 @@ export default function Footer() {
             <ul className="mt-3 space-y-2 text-sm">
               {company.map((l) => (
                 <li key={l.label}>
-                  <a href={l.href} className="hover:text-white">
-                    {l.label}
-                  </a>
+                  {l.route ? (
+                    <Link to={l.href} className="hover:text-white">
+                      {l.label}
+                    </Link>
+                  ) : (
+                    <a href={l.href} className="hover:text-white">
+                      {l.label}
+                    </a>
+                  )}
                 </li>
               ))}
             </ul>
