@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --color-kabaar-50: #f0fdf4;
+  --color-kabaar-100: #dcfce7;
+  --color-kabaar-200: #bbf7d0;
+  --color-kabaar-300: #86efac;
+  --color-kabaar-400: #4ade80;
+  --color-kabaar-500: #22c55e;
+  --color-kabaar-600: #16a34a;
+  --color-kabaar-700: #15803d;
+  --color-kabaar-800: #166534;
+  --color-kabaar-900: #14532d;
+  --color-kabaar-950: #052e16;
+  --color-earth-500: #d97706;
+  --color-earth-600: #b45309;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 1rem;
+  z-index: 100;
+  border-radius: 0.5rem;
+  background: #166534;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  left: 1rem;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-kabaar-50 text-kabaar-950 antialiased font-sans;
+}
+
+::selection {
+  @apply bg-kabaar-400/40;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(2deg);
+  }
+}
+
+.animate-float {
+  animation: float 5s ease-in-out infinite;
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.3;
+  }
+  100% {
+    transform: scale(0.95);
+    opacity: 0.6;
+  }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 3s ease-in-out infinite;
+}

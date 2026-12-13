@@ -1,0 +1,70 @@
+export const SCRAP_ORBIT_ITEMS = [
+  {
+    id: 'raddi',
+    title: 'Raddi',
+    emoji: '📰',
+    color: '#f59e0b',
+    angle: 0,
+    rate: 'Rs 60/kg',
+    rateNum: 60,
+    blurb: 'Newspapers and magazines — weighed on the scale, paid at today’s fixed rate.',
+  },
+  {
+    id: 'iron',
+    title: 'Iron & steel',
+    emoji: '🔩',
+    color: '#64748b',
+    angle: Math.PI * 0.4,
+    rate: 'Rs 120–140/kg',
+    rateNum: 120,
+    blurb: 'Rods, sheets, utensils — no guessing weight, no haggling on price.',
+  },
+  {
+    id: 'plastic',
+    title: 'Plastic',
+    emoji: '🥤',
+    color: '#06b6d4',
+    angle: Math.PI * 0.8,
+    rate: 'Rs 60/kg',
+    rateNum: 60,
+    blurb: 'Bottles and mixed plastic — sorted and recycled responsibly.',
+  },
+  {
+    id: 'cardboard',
+    title: 'Cardboard',
+    emoji: '📦',
+    color: '#ea580c',
+    angle: Math.PI * 1.2,
+    rate: 'Rs 45/kg',
+    rateNum: 45,
+    blurb: 'Boxes and cartons — ideal for homes and small shops.',
+  },
+  {
+    id: 'copper',
+    title: 'Copper & brass',
+    emoji: '🔌',
+    color: '#ca8a04',
+    angle: Math.PI * 1.6,
+    rate: 'Up to Rs 2,000/kg',
+    rateNum: 2000,
+    blurb: 'Wires and fittings — high-value metal, transparent weighing.',
+  },
+]
+
+export const JOURNEY_STAGES = [
+  {
+    title: 'Book a pickup',
+    detail: 'Choose items and a time slot — we confirm on WhatsApp.',
+    color: '#16a34a',
+  },
+  {
+    title: 'Digital weighing',
+    detail: 'Rider weighs in front of you on a calibrated scale. Re-weigh anytime.',
+    color: '#15803d',
+  },
+  {
+    title: 'Instant payment',
+    detail: 'Cash or wallet — exact amount with a WhatsApp receipt.',
+    color: '#14532d',
+  },
+]
