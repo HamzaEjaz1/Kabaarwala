@@ -18,9 +18,9 @@ export default function InfoExplorer3D() {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.45 }}
           >
-            <p className="text-kabaar-600 text-sm font-semibold uppercase tracking-wider">3D journey</p>
+            <p className="section-eyebrow">3D journey</p>
             <h2 className="font-display mt-2 text-3xl font-bold text-kabaar-950 sm:text-4xl">
-              See how Kabaarwala works — step by step
+              See how Kabaar Wala works — step by step
             </h2>
             <p className="mt-4 text-lg text-kabaar-800/75">{stage.detail}</p>
             <div className="mt-8 flex gap-2">

@@ -45,7 +45,7 @@ const pillars = [
     title: 'Verified riders',
     text: 'Uniform, ID card, background-checked before they visit you.',
     street: 'Street kabari: unknown visitors',
-    us: 'Trusted Kabaarwala team',
+    us: 'Trusted Kabaar Wala team',
     color: '#166534',
   },
   {
@@ -111,12 +111,12 @@ export default function Trust() {
         </motion.div>
 
         <motion.p
-          className="text-kabaar-600 mt-12 text-center text-sm font-semibold uppercase tracking-wider"
+          className="section-eyebrow mt-12 text-center"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
         >
-          Why people trust Kabaarwala
+          Why people trust Kabaar Wala
         </motion.p>
         <h2 className="font-display mx-auto mt-2 max-w-xl text-center text-2xl font-bold text-kabaar-950 sm:text-3xl">
           Tap a promise — see how we&apos;re different
@@ -213,7 +213,7 @@ export default function Trust() {
                 <div className="rounded-xl border border-kabaar-300 bg-kabaar-700 px-4 py-3 text-white">
                   <p className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wide text-kabaar-100">
                     <Check size={14} />
-                    Kabaarwala
+                    Kabaar Wala
                   </p>
                   <p className="mt-1 text-sm text-kabaar-50">{current.us}</p>
                 </div>

@@ -17,7 +17,7 @@ export default function Compare() {
   return (
     <AnimatedSection className="bg-kabaar-900 py-20 text-white sm:py-28" id="compare">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <p className="text-kabaar-300 text-center text-sm font-semibold uppercase tracking-wider">Purana kabari vs Kabaarwala</p>
+        <p className="text-sun-300 text-center text-sm font-semibold uppercase tracking-wider">Purana kabari vs Kabaar Wala</p>
         <h2 className="font-display mt-3 text-center text-3xl font-bold sm:text-4xl">Tap to compare</h2>
         <p className="mx-auto mt-3 max-w-lg text-center text-kabaar-200/80">
           Selling to a street kabari vs selling to us.
@@ -36,11 +36,11 @@ export default function Compare() {
               {side === key && (
                 <motion.span
                   layoutId="compare-pill"
-                  className="absolute inset-0 rounded-full bg-white shadow-lg"
+                  className={`absolute inset-0 rounded-full shadow-lg ${key === 'kabaar' ? 'bg-sun-300' : 'bg-white'}`}
                   transition={{ type: 'spring', stiffness: 400, damping: 30 }}
                 />
               )}
-              <span className="relative z-10">{key === 'street' ? 'Street kabari' : 'Kabaarwala'}</span>
+              <span className="relative z-10">{key === 'street' ? 'Street kabari' : 'Kabaar Wala'}</span>
             </button>
           ))}
         </div>
@@ -84,7 +84,7 @@ export default function Compare() {
               <tr className="border-b border-kabaar-700 bg-kabaar-950/50">
                 <th className="px-6 py-4 font-semibold text-kabaar-300"></th>
                 <th className="px-6 py-4 font-semibold">Street kabari</th>
-                <th className="px-6 py-4 font-semibold text-kabaar-300">Kabaarwala</th>
+                <th className="px-6 py-4 font-semibold text-sun-300">Kabaar Wala</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-kabaar-800">

@@ -33,7 +33,7 @@ export default function AreasPage() {
   }, [q, grouped])
 
   const meta = {
-    title: 'Scrap Pickup Areas in Islamabad | All Sectors | Kabaarwala',
+    title: 'Scrap Pickup Areas in Islamabad | All Sectors | Kabaar Wala',
     description:
       'Doorstep scrap & raddi pickup in every major Islamabad sector — D-12, F-series, G-series, Bahria, Blue Area and more. Free pickup, fixed rates, instant payment.',
     keywords: 'scrap pickup Islamabad sectors, raddi wala D-12, kabaria F-10 G-11, Islamabad kabaar areas',
@@ -53,7 +53,7 @@ export default function AreasPage() {
       <main id="main-content" className="bg-kabaar-50 pt-24 pb-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <Breadcrumbs items={meta.breadcrumbs} />
-          <p className="text-kabaar-600 text-sm font-semibold uppercase tracking-wider">Islamabad coverage</p>
+          <p className="section-eyebrow">Islamabad coverage</p>
           <h1 className="font-display mt-3 max-w-3xl text-3xl font-bold text-kabaar-950 sm:text-4xl">
             Scrap &amp; raddi pickup in your sector
           </h1>

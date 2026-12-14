@@ -1,6 +1,6 @@
-# Kabaarwala.online
+# Kabaar Wala
 
-Animated marketing site for Pakistan's online kabaria — digital weighing, fixed rates, free doorstep pickup.
+Animated marketing site for Pakistan's kabaria brand — digital weighing, fixed rates, free doorstep pickup.
 
 ## Run locally
 

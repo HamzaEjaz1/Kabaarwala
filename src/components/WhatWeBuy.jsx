@@ -11,7 +11,7 @@ export default function WhatWeBuy() {
   return (
     <AnimatedSection className="bg-white py-20 sm:py-28" id="buy">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <p className="text-kabaar-600 text-sm font-semibold uppercase tracking-wider">What we buy</p>
+        <p className="section-eyebrow text-center">What we buy</p>
         <h2 className="font-display mt-3 max-w-xl text-3xl font-bold text-kabaar-950 sm:text-4xl">
           If it&apos;s sitting in your store room, there&apos;s a good chance we&apos;ll buy it
         </h2>

@@ -18,16 +18,14 @@ export default function FAQ() {
   return (
     <AnimatedSection className="bg-white py-20 sm:py-28" id="faq">
       <div className="mx-auto max-w-3xl px-4 sm:px-6">
-        <p className="text-kabaar-600 text-center text-sm font-semibold uppercase tracking-wider">
-          Questions? Jawab haazir hain.
-        </p>
+        <p className="section-eyebrow text-center">Questions? Jawab haazir hain.</p>
         <h2 className="font-display mt-3 text-center text-3xl font-bold text-kabaar-950">Still unsure?</h2>
         <p className="mt-3 text-center text-kabaar-800/70">
           Message us on WhatsApp and a real person will reply.
         </p>
 
         <a
-          href={whatsappUrl('I have a question about Kabaarwala pickup.', 'faq')}
+          href={whatsappUrl('I have a question about Kabaar Wala pickup.', 'faq')}
           target="_blank"
           rel="noreferrer"
           className="mx-auto mt-6 flex w-fit items-center gap-2 rounded-full border-2 border-kabaar-300 px-6 py-3 font-semibold text-kabaar-800 transition hover:bg-kabaar-50"

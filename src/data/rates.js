@@ -48,7 +48,7 @@ export const FAQ_ITEMS = [
   },
   {
     q: 'Who comes to my home?',
-    a: 'A verified Kabaarwala rider in uniform with an ID card. They carry the digital scale and payment options you chose when booking.',
+    a: 'A verified Kabaar Wala rider in uniform with an ID card. They carry the digital scale and payment options you chose when booking.',
   },
   {
     q: 'Which cities do you cover?',

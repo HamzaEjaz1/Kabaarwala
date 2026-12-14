@@ -6,7 +6,7 @@ export default function ScrollProgress() {
 
   return (
     <motion.div
-      className="fixed top-0 left-0 right-0 z-[60] h-1 origin-left bg-kabaar-500"
+      className="fixed top-0 left-0 right-0 z-[60] h-1 origin-left bg-gradient-to-r from-kabaar-600 via-kabaar-500 to-sun-400"
       style={{ scaleX }}
       aria-hidden
     />

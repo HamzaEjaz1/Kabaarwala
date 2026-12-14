@@ -6,7 +6,7 @@ export default function NotFoundPage() {
     <>
       <Seo
         meta={{
-          title: 'Page not found | Kabaarwala',
+          title: 'Page not found | Kabaar Wala',
           description: 'This page does not exist. Browse Islamabad scrap pickup areas or return home.',
           path: '/404',
           robots: 'noindex, follow',

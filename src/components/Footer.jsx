@@ -27,11 +27,10 @@ export default function Footer() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
           <div>
             <p className="font-display text-xl font-bold text-white">
-              Kabaar<span className="text-kabaar-400">wala</span>
-              <span className="text-earth-500 text-base">.online</span>
+              Kabaar<span className="text-sun-400"> Wala</span>
             </p>
             <p className="mt-3 text-sm leading-relaxed text-kabaar-400">
-              {MOTTO}. Pakistan ka apna online kabaria — fair rates, digital weighing, doorstep pickup.
+              {MOTTO}. Pakistan ka apna kabaria — fair rates, digital weighing, doorstep pickup.
             </p>
             <div className="mt-4 flex gap-2">
               {SOCIAL_ICON_LINKS.map(({ id, href, label, Icon }) => (
@@ -98,7 +97,7 @@ export default function Footer() {
           </div>
         </div>
         <p className="mt-12 border-t border-kabaar-800 pt-8 text-center text-xs text-kabaar-500">
-          © 2026 Kabaarwala.online. All rights reserved. Scrap rates on this site are indicative — final payout based on weighing.
+          © 2026 Kabaar Wala. All rights reserved. Scrap rates on this site are indicative — final payout based on weighing.
         </p>
       </div>
     </footer>

@@ -54,7 +54,7 @@ export default function Business() {
   const treesYear = ((kg * 12) / 1000) * 17
 
   const b2bMessage = [
-    'Assalam o Alaikum! We are interested in B2B collaboration with Kabaarwala.',
+    'Assalam o Alaikum! We are interested in B2B collaboration with Kabaar Wala.',
     '',
     'Organisation type: Corporate / office / factory',
     'Estimated weekly waste (paper, cardboard, scrap): ___ kg',
@@ -116,7 +116,7 @@ export default function Business() {
               Start B2B collaboration
             </a>
             <a
-              href={whatsappUrl('I want a Kabaarwala business account for regular scrap pickup.', 'business')}
+              href={whatsappUrl('I want a Kabaar Wala business account for regular scrap pickup.', 'business')}
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-2 rounded-full border-2 border-white/40 px-6 py-3.5 font-semibold text-white transition hover:bg-white/10"
@@ -129,7 +129,7 @@ export default function Business() {
 
         <div className="mt-14 grid items-start gap-12 lg:grid-cols-2">
           <div>
-            <p className="text-kabaar-600 text-sm font-semibold uppercase tracking-wider">Estimate your returns</p>
+            <p className="section-eyebrow">Estimate your returns</p>
             <h3 className="font-display mt-2 text-2xl font-bold text-kabaar-950">Monthly corporate paper &amp; cardboard</h3>
             <p className="mt-2 text-kabaar-800/75">
               Slide to see indicative payout and environmental impact — final rates agreed per B2B contract.

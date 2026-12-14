@@ -17,11 +17,11 @@ export const SOCIAL_LINKS = {
 }
 
 export const SITE = {
-  name: 'Kabaarwala.online',
-  brand: 'Kabaarwala',
+  name: 'Kabaar Wala',
+  brand: 'Kabaar Wala',
   motto: MOTTO,
   url: 'https://kabaarwala.online',
-  title: 'Kabaarwala.online — Scrap Pickup Islamabad | Raddi, Metal, Plastic',
+  title: 'Kabaar Wala — Scrap Pickup Islamabad | Raddi, Metal, Plastic',
   description:
     'Sell raddi, cardboard, metal, plastic & e-waste in Islamabad. Free doorstep pickup, digital weighing in front of you, fixed daily rates & instant payment. Book on WhatsApp.',
   keywords:

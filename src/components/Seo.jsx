@@ -43,7 +43,7 @@ export default function Seo({ meta }) {
     upsertMeta('property', 'og:title', title)
     upsertMeta('property', 'og:description', description)
     upsertMeta('property', 'og:url', canonical)
-    upsertMeta('property', 'og:image:alt', 'Kabaarwala — scrap pickup Islamabad')
+    upsertMeta('property', 'og:image:alt', 'Kabaar Wala — scrap pickup Islamabad')
     upsertMeta('name', 'twitter:title', title)
     upsertMeta('name', 'twitter:description', description)
     upsertCanonical(canonical)

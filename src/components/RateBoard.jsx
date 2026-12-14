@@ -66,7 +66,7 @@ export default function RateBoard({ embedded = false }) {
       <div className={embedded ? '' : 'mx-auto max-w-6xl px-4 sm:px-6'}>
         {!embedded ? (
           <>
-            <p className="text-kabaar-600 text-sm font-semibold uppercase tracking-wider">Today&apos;s rates</p>
+            <p className="section-eyebrow">Today&apos;s rates</p>
             <h2 className="font-display mt-3 text-3xl font-bold text-kabaar-950 sm:text-4xl">
               Fixed, published rates per kg
             </h2>

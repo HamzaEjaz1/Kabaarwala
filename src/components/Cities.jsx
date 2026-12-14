@@ -24,7 +24,7 @@ export default function Cities() {
   return (
     <AnimatedSection className="py-20 sm:py-28" id="cities">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 text-center">
-        <p className="text-kabaar-600 text-sm font-semibold uppercase tracking-wider">Now serving Islamabad</p>
+        <p className="section-eyebrow text-center">Now serving Islamabad</p>
         <h2 className="font-display mx-auto mt-3 max-w-2xl text-3xl font-bold text-kabaar-950 sm:text-4xl">
           Doorstep pickup across Islamabad
         </h2>

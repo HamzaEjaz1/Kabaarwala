@@ -42,7 +42,7 @@ export default function SectorPage() {
       <main id="main-content" className="bg-kabaar-50 pt-24 pb-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <Breadcrumbs items={breadcrumbs} />
-          <p className="text-kabaar-600 text-sm font-semibold uppercase tracking-wider">{MOTTO}</p>
+          <p className="section-eyebrow">{MOTTO}</p>
           <h1 className="font-display mt-3 max-w-3xl text-3xl font-bold text-kabaar-950 sm:text-4xl lg:text-5xl">
             Scrap &amp; raddi pickup in {sector.fullName}
           </h1>

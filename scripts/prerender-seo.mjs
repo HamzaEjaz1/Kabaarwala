@@ -22,7 +22,7 @@ function escText(s) {
 
 function sectorMeta(sector) {
   return {
-    title: `Scrap & Raddi Pickup ${sector.fullName} | Kabaarwala`,
+    title: `Scrap & Raddi Pickup ${sector.fullName} | Kabaar Wala`,
     description: `Free scrap pickup in ${sector.fullName}. Sell raddi, cardboard, metal & plastic from home — digital weighing, fixed rates, instant payment. Book on WhatsApp.`,
     path: `/scrap-pickup/${sector.slug}`,
     areaName: sector.fullName,
@@ -40,7 +40,7 @@ function jsonLd({ title, description, path, areaName, breadcrumbs }) {
     {
       '@type': 'LocalBusiness',
       '@id': `${BASE}/#business`,
-      name: 'Kabaarwala',
+      name: 'Kabaar Wala',
       url: BASE,
       telephone: '+923118203633',
       address: {
@@ -112,7 +112,7 @@ function writeRoute(dir, html) {
 }
 
 const areasMeta = {
-  title: 'Scrap Pickup Areas in Islamabad | All Sectors | Kabaarwala',
+  title: 'Scrap Pickup Areas in Islamabad | All Sectors | Kabaar Wala',
   description:
     'Doorstep scrap & raddi pickup in every major Islamabad sector — D-12, F-series, G-series, Bahria, Blue Area and more. Free pickup, fixed rates, instant payment.',
   path: '/areas',

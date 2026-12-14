@@ -25,10 +25,9 @@ export default function Header() {
       style={{ backgroundColor: bg, boxShadow: shadow }}
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
-        <Link to="/" className="font-display group flex items-baseline gap-0.5 text-lg font-bold tracking-tight">
+        <Link to="/" className="font-display group flex items-baseline gap-1 text-lg font-bold tracking-tight">
           <span className="text-kabaar-800">Kabaar</span>
-          <span className="text-kabaar-600">wala</span>
-          <span className="text-earth-600 text-sm font-semibold">.online</span>
+          <span className="text-sun-600">Wala</span>
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex">
@@ -64,7 +63,7 @@ export default function Header() {
           </a>
           <a
             href="/#book"
-            className="rounded-full bg-kabaar-700 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-kabaar-700/25 transition hover:bg-kabaar-800 hover:shadow-kabaar-800/30"
+            className="rounded-full bg-kabaar-700 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-kabaar-700/25 ring-2 ring-sun-400/50 transition hover:bg-kabaar-800 hover:shadow-sun-400/20"
           >
             Book pickup
           </a>

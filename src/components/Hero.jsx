@@ -30,6 +30,7 @@ function ParallaxGlow() {
   return (
     <div className="pointer-events-none absolute inset-0">
       <motion.div className="absolute -right-32 top-16 h-80 w-80 rounded-full bg-kabaar-300/25 blur-3xl" style={{ x, y }} />
+      <div className="absolute -left-24 bottom-0 h-64 w-64 rounded-full bg-sun-300/30 blur-3xl" aria-hidden />
       <div
         className="pointer-events-auto absolute inset-0"
         aria-hidden
@@ -75,12 +76,12 @@ export default function Hero() {
         <div className="grid items-center gap-8 lg:grid-cols-[1fr_1.05fr] lg:gap-10">
           <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.55 }}>
             <motion.div
-              className="inline-flex items-center gap-2 rounded-full border border-kabaar-300/80 bg-white/90 px-3.5 py-1 shadow-sm backdrop-blur"
-              animate={{ boxShadow: ['0 0 0 rgba(34,197,94,0)', '0 0 20px rgba(34,197,94,0.2)', '0 0 0 rgba(34,197,94,0)'] }}
+              className="inline-flex items-center gap-2 rounded-full border border-sun-400/90 bg-gradient-to-r from-white to-sun-50 px-3.5 py-1 shadow-sm shadow-sun-200/50 backdrop-blur"
+              animate={{ boxShadow: ['0 0 0 rgba(250,204,21,0)', '0 0 22px rgba(250,204,21,0.35)', '0 0 0 rgba(250,204,21,0)'] }}
               transition={{ duration: 3, repeat: Infinity }}
             >
-              <Receipt size={14} className="text-kabaar-600" />
-              <span className="font-display bg-gradient-to-r from-kabaar-800 to-kabaar-600 bg-clip-text text-xs font-bold tracking-widest text-transparent uppercase sm:text-sm">
+              <Receipt size={14} className="text-sun-600" />
+              <span className="font-display bg-gradient-to-r from-kabaar-800 via-kabaar-600 to-sun-600 bg-clip-text text-xs font-bold tracking-widest text-transparent uppercase sm:text-sm">
                 {MOTTO}
               </span>
             </motion.div>
@@ -94,7 +95,7 @@ export default function Hero() {
               Free pickup · honest weighing · today&apos;s rate · cash in hand.
             </p>
             <p className="mt-2 max-w-md text-sm text-kabaar-700/75">
-              Islamabad&apos;s online kabaria. Sell raddi &amp; scrap from home — no haggling.
+              Islamabad&apos;s kabaria. Sell raddi &amp; scrap from home — no haggling.
             </p>
 
             <a
@@ -103,8 +104,8 @@ export default function Hero() {
             >
               {FLOW.map((step, i) => (
                 <span key={step} className="inline-flex items-center gap-1">
-                  <span className="rounded-md bg-kabaar-100 px-2 py-0.5">{step}</span>
-                  {i < FLOW.length - 1 && <ChevronRight size={14} className="text-kabaar-400" />}
+                  <span className="rounded-md bg-gradient-to-r from-kabaar-100 to-sun-100 px-2 py-0.5 ring-1 ring-sun-200/80">{step}</span>
+                  {i < FLOW.length - 1 && <ChevronRight size={14} className="text-sun-500" />}
                 </span>
               ))}
             </a>
@@ -112,7 +113,7 @@ export default function Hero() {
             <div className="mt-7 flex flex-wrap gap-2.5">
               <a
                 href="#book"
-                className="group inline-flex items-center gap-2 rounded-full bg-kabaar-700 px-6 py-3 font-semibold text-white shadow-lg shadow-kabaar-700/25 hover:bg-kabaar-800"
+                className="group inline-flex items-center gap-2 rounded-full bg-kabaar-700 px-6 py-3 font-semibold text-white shadow-lg shadow-kabaar-700/25 ring-2 ring-sun-400/70 ring-offset-2 ring-offset-kabaar-50 hover:bg-kabaar-800"
               >
                 Book pickup
                 <ArrowRight size={17} className="transition group-hover:translate-x-0.5" />
@@ -121,7 +122,7 @@ export default function Hero() {
                 href={whatsappUrl('Hi! I want to sell scrap in Islamabad.', 'hero_cta')}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border-2 border-kabaar-300 bg-white px-6 py-3 font-semibold text-kabaar-800"
+                className="inline-flex items-center gap-2 rounded-full border-2 border-sun-400 bg-sun-50 px-6 py-3 font-semibold text-kabaar-900"
               >
                 <MessageCircle size={17} />
                 WhatsApp
@@ -129,13 +130,13 @@ export default function Hero() {
             </div>
 
             <div className="mt-6 flex flex-wrap gap-2 text-xs font-medium">
-              <a href="#rates" className="rounded-full border border-kabaar-200 px-3 py-1.5 text-kabaar-700 hover:bg-white">
+              <a href="#rates" className="rounded-full border border-sun-300 bg-white/80 px-3 py-1.5 text-kabaar-800 hover:bg-sun-50">
                 Rates
               </a>
-              <a href="#trust" className="rounded-full border border-kabaar-200 px-3 py-1.5 text-kabaar-700 hover:bg-white">
+              <a href="#trust" className="rounded-full border border-sun-300 bg-white/80 px-3 py-1.5 text-kabaar-800 hover:bg-sun-50">
                 Why trust us
               </a>
-              <a href="#how" className="rounded-full border border-kabaar-200 px-3 py-1.5 text-kabaar-700 hover:bg-white">
+              <a href="#how" className="rounded-full border border-sun-300 bg-white/80 px-3 py-1.5 text-kabaar-800 hover:bg-sun-50">
                 How it works
               </a>
             </div>

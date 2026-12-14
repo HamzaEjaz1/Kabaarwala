@@ -20,14 +20,14 @@ export function relatedSectorsFor(allSectors, sector, limit = 8) {
 }
 
 export function sectorMeta(sector) {
-  const title = `Scrap & Raddi Pickup ${sector.fullName} | Kabaarwala`
+  const title = `Scrap & Raddi Pickup ${sector.fullName} | Kabaar Wala`
   const description = `Free scrap pickup in ${sector.fullName}. Sell raddi, cardboard, metal & plastic from home — digital weighing, fixed rates, instant payment. Book on WhatsApp.`
   const keywords = `kabaria ${sector.name}, raddi wala ${sector.name}, scrap buyer ${sector.name} Islamabad, kabaar rate ${sector.name}`
   return { title, description, keywords, path: sectorPath(sector.slug) }
 }
 
 export function sectorIntro(sector) {
-  return `Homes, shops and offices in ${sector.fullName} trust Kabaarwala for doorstep scrap pickup. We buy newspaper raddi, cardboard, iron, copper, plastic and e-waste with a digital scale you can see and today’s fixed per-kg rates — no street kabari haggling.`
+  return `Homes, shops and offices in ${sector.fullName} trust Kabaar Wala for doorstep scrap pickup. We buy newspaper raddi, cardboard, iron, copper, plastic and e-waste with a digital scale you can see and today’s fixed per-kg rates — no street kabari haggling.`
 }
 
 export function groupSectorsForAreas(allSectors) {

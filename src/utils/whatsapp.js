@@ -3,14 +3,14 @@ import { WHATSAPP } from '../data/rates'
 /** Build wa.me link with optional campaign tag inside the message for tracking. */
 export function whatsappUrl(message, campaign = 'website', { appendTag = true } = {}) {
   const body = appendTag
-    ? `${message.trim()}\n\n(Sent via ${campaign} — kabaarwala.online)`
+    ? `${message.trim()}\n\n(Sent via ${campaign} — Kabaar Wala)`
     : message.trim()
   return `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(body)}`
 }
 
 export function quoteMessage({ item, kg, estimate }) {
   return [
-    'Assalam o Alaikum! I want a pickup quote from Kabaarwala.online.',
+    'Assalam o Alaikum! I want a pickup quote from Kabaar Wala.',
     '',
     `Item: ${item}`,
     `Approx. weight: ${kg} kg`,

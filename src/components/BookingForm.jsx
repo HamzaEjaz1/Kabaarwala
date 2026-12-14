@@ -32,7 +32,7 @@ export default function BookingForm() {
   function buildMessage() {
     const labels = BUY_CATEGORIES.filter((c) => itemIds.has(c.id)).map((c) => c.title)
     const lines = [
-      'Assalam o Alaikum! I want to book a Kabaarwala pickup.',
+      'Assalam o Alaikum! I want to book a Kabaar Wala pickup.',
       '',
       `Items: ${labels.join(', ') || '—'}`,
       `Approx. weight: ${weight || '—'}`,
@@ -54,7 +54,7 @@ export default function BookingForm() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="grid gap-12 lg:grid-cols-5">
           <div className="lg:col-span-2">
-            <p className="text-kabaar-600 text-sm font-semibold uppercase tracking-wider">Book your free pickup</p>
+            <p className="section-eyebrow">Book your free pickup</p>
             <h2 className="font-display mt-3 text-3xl font-bold text-kabaar-950">Goes straight to our WhatsApp</h2>
             <p className="mt-3 text-kabaar-800/70">We&apos;ll confirm your time slot.</p>
             <ul className="mt-8 space-y-3 text-sm text-kabaar-800/80">

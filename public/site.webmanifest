@@ -1,11 +1,11 @@
 {
-  "name": "Kabaarwala.online",
-  "short_name": "Kabaarwala",
+  "name": "Kabaar Wala",
+  "short_name": "Kabaar Wala",
   "description": "Sell scrap from home — Islamabad. Free pickup, digital weighing, instant payment.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f0fdf4",
-  "theme_color": "#15803d",
+  "background_color": "#fefce8",
+  "theme_color": "#16a34a",
   "icons": [
     {
       "src": "/favicon.svg",
